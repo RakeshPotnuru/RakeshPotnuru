@@ -20,11 +20,11 @@
 ### 📜 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [What I’d build first on Taku OS](https://medium.com/@itsrakesh/what-id-build-first-on-taku-os-3bd43371e68f?source=rss-e09c62468ad2------2)
 - [Getting Started with OAuth2 and JWT in Spring Boot](https://medium.com/@itsrakesh/getting-started-with-oauth2-and-jwt-in-spring-boot-8151df89acbe?source=rss-e09c62468ad2------2)
 - [Saving Content Isn’t the Same as Understanding It](https://medium.com/@itsrakesh/saving-content-isnt-the-same-as-understanding-it-6f207e866a94?source=rss-e09c62468ad2------2)
 - [AI Tools I Used This Month](https://medium.com/@itsrakesh/ai-tools-i-used-this-month-abf44e21aa98?source=rss-e09c62468ad2------2)
 - [Integrating DeepSeek API in NextJs and ExpressJs App](https://blog.devgenius.io/integrating-deepseek-api-in-nextjs-and-expressjs-app-e6234ac3c2bc?source=rss-e09c62468ad2------2)
-- [Email Verification System in Next.js and tRPC with Resend](https://medium.com/codex/email-verification-system-in-next-js-and-trpc-with-resend-a19515817934?source=rss-e09c62468ad2------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
